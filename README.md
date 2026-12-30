@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-`npm run build`는 60편 데이터 검증, TypeScript 검사, Vite 빌드를 실행합니다. 빌드 결과는 `dist/`에 생성됩니다. 라우팅은 `HashRouter`를 사용해 정적 호스팅의 하위 경로에서도 동작합니다. 배포 설정은 포함하지 않았습니다.
+`npm run build`는 60편 데이터 검증, TypeScript 검사, Vite 빌드를 실행합니다. 빌드 결과는 `dist/`에 생성됩니다. 라우팅은 `HashRouter`를 사용해 정적 호스팅의 하위 경로에서도 동작합니다. `master`에 push하면 GitHub Actions(`.github/workflows/pages.yml`)가 https://peterica.github.io/peca-saja-web/ 에 배포합니다.
 
 ## 학습 흐름
 
@@ -22,13 +22,14 @@ npm run dev
 ## 데이터와 저장
 
 - `src/data/saja-60.json`: 60편 제목·한자·YouTube ID와 학습 콘텐츠입니다. 영상 ID는 공개 60편 목록에 맞춰 입력했습니다.
-- 영상 원고가 확인된 **#51 과유불급**은 그 내용을 반영했습니다. 나머지 **#01~#50, #52~#60**은 성어 뜻과 영상 제목을 기준으로 학습 이야기를 작성했습니다. 해당 편의 영상 원고 대조는 추후 필요합니다.
+- **#01~#02, #30~#36, #49~#60**(21편)의 이야기·훈음·식탁 질문은 영상 원본 대본을 그대로 옮겼습니다. 나머지 **39편**은 성어 뜻과 영상 제목을 기준으로 작성했으며, 영상 원고 대조가 더 필요합니다.
 - 브라우저 `localStorage`의 `peca_saja_state_v1`에 프로필별 진행 상황을 저장합니다. 서버 동기화는 없습니다. 브라우저 데이터를 지우기 전에 부모 모드에서 백업해 주세요. 백업 파일에는 PIN도 들어 있으므로 안전하게 보관해 주세요.
 - #29의 화면 제목은 **백문이불여일견**이고, 한자 여섯 글자 **百聞不如一見**의 개별 음은 **백문불여일견**입니다. 화면의 훈음 카드는 한자 한 글자당 한 칸을 씁니다.
 
 ## 화면과 테마 구조
 
-- `src/main.tsx`: `Shell`, `Home`, `Study`, `HanjaGrid`, `Packs`, `Quiz`, `Wrong`, `Parent`, `ProfileEditor` 컴포넌트와 라우트
+- `src/main.tsx`: `Shell`, `StickerBoard`, `Home`, `Study`, `HanjaGrid`, `Packs`, `Quiz`, `Wrong`, `Parent`, `ProfileEditor` 컴포넌트와 라우트
+- `src/icons.tsx`: 메뉴 아이콘, 별 스티커(`Star`)와 완료 애니메이션(`StarSticker`)
 - `src/state.ts`: 로컬 저장, 회독 추천, 완료·오답·즐겨찾기, 백업·복원
 - `src/style.css`: 반응형 기본 화면과 `:root`의 브랜드 색상 토큰 (`--oak`, `--forest`, `--cream`, `--star`)
-- 한자 글꼴은 `Noto Serif KR` 웹폰트와 시스템 CJK 폴백을 사용합니다. 웹폰트가 없는 오프라인 환경에서는 기기에 설치된 CJK 글꼴을 사용합니다.
+- 글꼴은 외부 서버 없이 함께 배포합니다. 화면 글꼴은 Pretendard, 한자는 60편에 쓰인 글자만 담은 Noto Serif CJK KR(`src/fonts/saja-hanja.woff2`, SIL OFL 1.1)입니다. **새 한자를 추가하면 이 글꼴 파일도 다시 만들어야 합니다.**

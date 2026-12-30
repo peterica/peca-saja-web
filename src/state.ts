@@ -119,6 +119,12 @@ function emit(next: AppState) {
   }
   listeners.forEach((listener) => listener());
 }
+// 다른 탭에서 바뀐 기록을 받아 와, 오래된 상태로 덮어쓰지 않게 한다.
+window.addEventListener("storage", (event) => {
+  if (event.key !== KEY && event.key !== null) return;
+  current = loadState();
+  listeners.forEach((listener) => listener());
+});
 export const getState = () => current;
 export const useAppState = () =>
   useSyncExternalStore(
@@ -193,6 +199,7 @@ export function recordStudy(id: number, status: StudyStatus) {
   const profile = activeProfile(current);
   const round = currentRound(profile);
   const day = todayKey();
+  const star = status === "done" && !profile.completed[id]?.[round];
   updateProfile(profile.id, (p) => ({
     ...p,
     completed: {
@@ -206,8 +213,12 @@ export function recordStudy(id: number, status: StudyStatus) {
       ...p.dailyLog,
       [day]: [...new Set([...(p.dailyLog[day] ?? []), id])],
     },
-    stars: p.stars + (p.completed[id]?.[round] ? 0 : status === "done" ? 1 : 0),
+    stars: p.stars + (star ? 1 : 0),
   }));
+  return {
+    star,
+    roundUp: round === 1 && currentRound(activeProfile(current)) === 2,
+  };
 }
 export function toggleFavorite(id: number) {
   const profile = activeProfile(current);
@@ -233,13 +244,21 @@ export function markCorrect(id: number) {
     stars: p.stars + 1,
   }));
 }
-export function importBackup(value: unknown) {
+export function parseBackup(text: string): AppState {
+  let value: unknown = null;
+  try {
+    value = JSON.parse(text);
+  } catch {
+    /* 아래에서 형식 오류로 함께 안내한다. */
+  }
   if (!validState(value))
     throw new Error(
       "백업 형식이 올바르지 않아요. 앱에서 내보낸 JSON 파일을 선택해 주세요.",
     );
-  emit(value);
+  const { version, activeProfileId, profiles, pin } = value;
+  return { version, activeProfileId, profiles, pin };
 }
+export const importBackup = (state: AppState) => emit(state);
 export function exportBackup() {
   return JSON.stringify(
     { ...current, exportedAt: new Date().toISOString() },
