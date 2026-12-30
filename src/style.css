@@ -368,7 +368,7 @@ a {
 .story-copy blockquote {
   margin: 28px 0 0;
   padding: 18px 22px;
-  border-left: 5px solid var(--star);
+  border-radius: 12px;
   background: #fff8d9;
   font-weight: 800;
 }
