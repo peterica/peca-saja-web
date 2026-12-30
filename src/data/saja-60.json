@@ -1,0 +1,3750 @@
+[
+  {
+    "id": 1,
+    "code": "01",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "일석이조",
+    "hanja": "一石二鳥",
+    "summary": "한 가지 일로 두 가지 이익을 얻어요.",
+    "story": [
+      "도서관까지 걸어가며 운동도 하고 책도 빌렸어요.",
+      "한 번의 행동으로 좋은 일이 두 가지 생겼지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "一",
+        "hun": "하나",
+        "eum": "일"
+      },
+      {
+        "char": "石",
+        "hun": "돌",
+        "eum": "석"
+      },
+      {
+        "char": "二",
+        "hun": "둘",
+        "eum": "이"
+      },
+      {
+        "char": "鳥",
+        "hun": "새",
+        "eum": "조"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "一石",
+        "reading": "일석",
+        "meaning": "하나 · 돌"
+      },
+      {
+        "hanja": "二鳥",
+        "reading": "이조",
+        "meaning": "둘 · 새"
+      }
+    ],
+    "tableQuestion": "오늘 일석이조라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 일석이조를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "Ww2iQSUmkrA",
+    "youtubeUrl": "https://www.youtube.com/shorts/Ww2iQSUmkrA",
+    "quiz": {
+      "situation": "도서관까지 걸어가며 운동도 하고 책도 빌렸어요. 한 번의 행동으로 좋은 일이 두 가지 생겼지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "작심삼일",
+        "일심동체",
+        "칠전팔기",
+        "일석이조"
+      ],
+      "answer": "일석이조",
+      "hintInitial": "ㅇㅅㅇㅈ"
+    },
+    "relatedSajaIds": [
+      57
+    ]
+  },
+  {
+    "id": 2,
+    "code": "02",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "작심삼일",
+    "hanja": "作心三日",
+    "summary": "굳게 마음먹은 일이 며칠 못 가 끝나요.",
+    "story": [
+      "새해에 매일 책을 읽기로 다짐했어요.",
+      "그런데 사흘 뒤부터 책을 펴지 않았어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "作",
+        "hun": "지을",
+        "eum": "작"
+      },
+      {
+        "char": "心",
+        "hun": "마음",
+        "eum": "심"
+      },
+      {
+        "char": "三",
+        "hun": "석",
+        "eum": "삼"
+      },
+      {
+        "char": "日",
+        "hun": "날",
+        "eum": "일"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "作心",
+        "reading": "작심",
+        "meaning": "지을 · 마음"
+      },
+      {
+        "hanja": "三日",
+        "reading": "삼일",
+        "meaning": "석 · 날"
+      }
+    ],
+    "tableQuestion": "오늘 작심삼일이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 작심삼일을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "i1UXQ7iHFDE",
+    "youtubeUrl": "https://www.youtube.com/shorts/i1UXQ7iHFDE",
+    "quiz": {
+      "situation": "새해에 매일 책을 읽기로 다짐했어요. 그런데 사흘 뒤부터 책을 펴지 않았어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "초지일관",
+        "안분지족",
+        "작심삼일",
+        "유비무환"
+      ],
+      "answer": "작심삼일",
+      "hintInitial": "ㅈㅅㅅㅇ"
+    }
+  },
+  {
+    "id": 3,
+    "code": "03",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "유비무환",
+    "hanja": "有備無患",
+    "summary": "미리 준비하면 걱정할 일이 줄어요.",
+    "story": [
+      "비가 오기 전에 우산을 챙겼어요.",
+      "갑자기 소나기가 내려도 당황하지 않았지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "有",
+        "hun": "있을",
+        "eum": "유"
+      },
+      {
+        "char": "備",
+        "hun": "갖출",
+        "eum": "비"
+      },
+      {
+        "char": "無",
+        "hun": "없을",
+        "eum": "무"
+      },
+      {
+        "char": "患",
+        "hun": "근심",
+        "eum": "환"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "有備",
+        "reading": "유비",
+        "meaning": "있을 · 갖출"
+      },
+      {
+        "hanja": "無患",
+        "reading": "무환",
+        "meaning": "없을 · 근심"
+      }
+    ],
+    "tableQuestion": "오늘 유비무환이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 유비무환을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "jHwoHysIoIs",
+    "youtubeUrl": "https://www.youtube.com/shorts/jHwoHysIoIs",
+    "quiz": {
+      "situation": "비가 오기 전에 우산을 챙겼어요. 갑자기 소나기가 내려도 당황하지 않았지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "진인사대천명",
+        "유비무환",
+        "대기만성",
+        "중도하차"
+      ],
+      "answer": "유비무환",
+      "hintInitial": "ㅇㅂㅁㅎ"
+    }
+  },
+  {
+    "id": 4,
+    "code": "04",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "대기만성",
+    "hanja": "大器晚成",
+    "summary": "큰 인물이나 큰일은 오랜 시간이 걸려 이루어져요.",
+    "story": [
+      "친구보다 늦게 꽃을 피우는 나무가 있어요.",
+      "천천히 자라도 튼튼한 열매를 맺을 수 있지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "大",
+        "hun": "큰",
+        "eum": "대"
+      },
+      {
+        "char": "器",
+        "hun": "그릇",
+        "eum": "기"
+      },
+      {
+        "char": "晚",
+        "hun": "늦을",
+        "eum": "만"
+      },
+      {
+        "char": "成",
+        "hun": "이룰",
+        "eum": "성"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "大器",
+        "reading": "대기",
+        "meaning": "큰 · 그릇"
+      },
+      {
+        "hanja": "晚成",
+        "reading": "만성",
+        "meaning": "늦을 · 이룰"
+      }
+    ],
+    "tableQuestion": "오늘 대기만성이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 대기만성을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "5LP-JzAW_MY",
+    "youtubeUrl": "https://www.youtube.com/shorts/5LP-JzAW_MY",
+    "quiz": {
+      "situation": "친구보다 늦게 꽃을 피우는 나무가 있어요. 천천히 자라도 튼튼한 열매를 맺을 수 있지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "대기만성",
+        "백전백승",
+        "자포자기",
+        "일석이조"
+      ],
+      "answer": "대기만성",
+      "hintInitial": "ㄷㄱㅁㅅ"
+    }
+  },
+  {
+    "id": 5,
+    "code": "05",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "백전백승",
+    "hanja": "百戰百勝",
+    "summary": "싸울 때마다 이겨요.",
+    "story": [
+      "시합을 앞두고 팀이 함께 전략을 짰어요.",
+      "꾸준히 연습하자 경기마다 좋은 결과가 났어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "百",
+        "hun": "일백",
+        "eum": "백"
+      },
+      {
+        "char": "戰",
+        "hun": "싸움",
+        "eum": "전"
+      },
+      {
+        "char": "百",
+        "hun": "일백",
+        "eum": "백"
+      },
+      {
+        "char": "勝",
+        "hun": "이길",
+        "eum": "승"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "百戰",
+        "reading": "백전",
+        "meaning": "일백 · 싸움"
+      },
+      {
+        "hanja": "百勝",
+        "reading": "백승",
+        "meaning": "일백 · 이길"
+      }
+    ],
+    "tableQuestion": "오늘 백전백승이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 백전백승을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "DNTqD1ZhR6s",
+    "youtubeUrl": "https://www.youtube.com/shorts/DNTqD1ZhR6s",
+    "quiz": {
+      "situation": "시합을 앞두고 팀이 함께 전략을 짰어요. 꾸준히 연습하자 경기마다 좋은 결과가 났어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "일심동체",
+        "칠전팔기",
+        "작심삼일",
+        "백전백승"
+      ],
+      "answer": "백전백승",
+      "hintInitial": "ㅂㅈㅂㅅ"
+    }
+  },
+  {
+    "id": 6,
+    "code": "06",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "일심동체",
+    "hanja": "一心同體",
+    "summary": "마음과 몸이 하나처럼 힘을 합쳐요.",
+    "story": [
+      "운동회에서 친구들이 같은 목표를 향해 뛰었어요.",
+      "서로 도우니 한 몸처럼 움직일 수 있었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "心",
+        "hun": "마음",
+        "eum": "심"
+      },
+      {
+        "char": "同",
+        "hun": "한가지",
+        "eum": "동"
+      },
+      {
+        "char": "體",
+        "hun": "몸",
+        "eum": "체"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "一心",
+        "reading": "일심",
+        "meaning": "한 · 마음"
+      },
+      {
+        "hanja": "同體",
+        "reading": "동체",
+        "meaning": "한가지 · 몸"
+      }
+    ],
+    "tableQuestion": "오늘 일심동체라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 일심동체를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "k_qmPC_igpA",
+    "youtubeUrl": "https://www.youtube.com/shorts/k_qmPC_igpA",
+    "quiz": {
+      "situation": "운동회에서 친구들이 같은 목표를 향해 뛰었어요. 서로 도우니 한 몸처럼 움직일 수 있었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "안분지족",
+        "유비무환",
+        "일심동체",
+        "초지일관"
+      ],
+      "answer": "일심동체",
+      "hintInitial": "ㅇㅅㄷㅊ"
+    }
+  },
+  {
+    "id": 7,
+    "code": "07",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "초지일관",
+    "hanja": "初志一貫",
+    "summary": "처음 세운 뜻을 끝까지 지켜요.",
+    "story": [
+      "어려운 퍼즐을 풀다가 포기하고 싶었어요.",
+      "처음의 목표를 기억하고 끝까지 해냈지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "初",
+        "hun": "처음",
+        "eum": "초"
+      },
+      {
+        "char": "志",
+        "hun": "뜻",
+        "eum": "지"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "貫",
+        "hun": "꿸",
+        "eum": "관"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "初志",
+        "reading": "초지",
+        "meaning": "처음 · 뜻"
+      },
+      {
+        "hanja": "一貫",
+        "reading": "일관",
+        "meaning": "한 · 꿸"
+      }
+    ],
+    "tableQuestion": "오늘 초지일관이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 초지일관을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "gMfoNxZxOaI",
+    "youtubeUrl": "https://www.youtube.com/shorts/gMfoNxZxOaI",
+    "quiz": {
+      "situation": "어려운 퍼즐을 풀다가 포기하고 싶었어요. 처음의 목표를 기억하고 끝까지 해냈지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "대기만성",
+        "초지일관",
+        "중도하차",
+        "진인사대천명"
+      ],
+      "answer": "초지일관",
+      "hintInitial": "ㅊㅈㅇㄱ"
+    }
+  },
+  {
+    "id": 8,
+    "code": "08",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "중도하차",
+    "hanja": "中途下車",
+    "summary": "하던 일을 도중에 그만두어요.",
+    "story": [
+      "산을 오르던 사람이 중간에서 내려왔어요.",
+      "시작한 일을 끝내지 못한 셈이지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "中",
+        "hun": "가운데",
+        "eum": "중"
+      },
+      {
+        "char": "途",
+        "hun": "길",
+        "eum": "도"
+      },
+      {
+        "char": "下",
+        "hun": "내릴",
+        "eum": "하"
+      },
+      {
+        "char": "車",
+        "hun": "수레",
+        "eum": "차"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "中途",
+        "reading": "중도",
+        "meaning": "가운데 · 길"
+      },
+      {
+        "hanja": "下車",
+        "reading": "하차",
+        "meaning": "내릴 · 수레"
+      }
+    ],
+    "tableQuestion": "오늘 중도하차라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 중도하차를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "BiuVWbEh1EQ",
+    "youtubeUrl": "https://www.youtube.com/shorts/BiuVWbEh1EQ",
+    "quiz": {
+      "situation": "산을 오르던 사람이 중간에서 내려왔어요. 시작한 일을 끝내지 못한 셈이지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "중도하차",
+        "자포자기",
+        "일석이조",
+        "백전백승"
+      ],
+      "answer": "중도하차",
+      "hintInitial": "ㅈㄷㅎㅊ"
+    }
+  },
+  {
+    "id": 9,
+    "code": "09",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "자포자기",
+    "hanja": "自暴自棄",
+    "summary": "스스로를 버리고 아무 노력도 하지 않아요.",
+    "story": [
+      "시험에서 한 번 틀렸다고 다시는 못할 거라 생각했어요.",
+      "하지만 다시 시작하면 달라질 수 있어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "自",
+        "hun": "스스로",
+        "eum": "자"
+      },
+      {
+        "char": "暴",
+        "hun": "사나울",
+        "eum": "포"
+      },
+      {
+        "char": "自",
+        "hun": "스스로",
+        "eum": "자"
+      },
+      {
+        "char": "棄",
+        "hun": "버릴",
+        "eum": "기"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "自暴",
+        "reading": "자포",
+        "meaning": "스스로 · 사나울"
+      },
+      {
+        "hanja": "自棄",
+        "reading": "자기",
+        "meaning": "스스로 · 버릴"
+      }
+    ],
+    "tableQuestion": "오늘 자포자기라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 자포자기를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "8H3fKou7fyg",
+    "youtubeUrl": "https://www.youtube.com/shorts/8H3fKou7fyg",
+    "quiz": {
+      "situation": "시험에서 한 번 틀렸다고 다시는 못할 거라 생각했어요. 하지만 다시 시작하면 달라질 수 있어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "칠전팔기",
+        "작심삼일",
+        "일심동체",
+        "자포자기"
+      ],
+      "answer": "자포자기",
+      "hintInitial": "ㅈㅍㅈㄱ"
+    }
+  },
+  {
+    "id": 10,
+    "code": "10",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "칠전팔기",
+    "hanja": "七顚八起",
+    "summary": "여러 번 실패해도 다시 일어나요.",
+    "story": [
+      "자전거를 배우며 자꾸 넘어졌어요.",
+      "다시 일어나 연습한 끝에 혼자 달릴 수 있었어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "七",
+        "hun": "일곱",
+        "eum": "칠"
+      },
+      {
+        "char": "顚",
+        "hun": "넘어질",
+        "eum": "전"
+      },
+      {
+        "char": "八",
+        "hun": "여덟",
+        "eum": "팔"
+      },
+      {
+        "char": "起",
+        "hun": "일어날",
+        "eum": "기"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "七顚",
+        "reading": "칠전",
+        "meaning": "일곱 · 넘어질"
+      },
+      {
+        "hanja": "八起",
+        "reading": "팔기",
+        "meaning": "여덟 · 일어날"
+      }
+    ],
+    "tableQuestion": "오늘 칠전팔기라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 칠전팔기를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "B_zFQoYcdvA",
+    "youtubeUrl": "https://www.youtube.com/shorts/B_zFQoYcdvA",
+    "quiz": {
+      "situation": "자전거를 배우며 자꾸 넘어졌어요. 다시 일어나 연습한 끝에 혼자 달릴 수 있었어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "유비무환",
+        "초지일관",
+        "칠전팔기",
+        "안분지족"
+      ],
+      "answer": "칠전팔기",
+      "hintInitial": "ㅊㅈㅍㄱ"
+    }
+  },
+  {
+    "id": 11,
+    "code": "11",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "안분지족",
+    "hanja": "安分知足",
+    "summary": "자기 처지를 받아들이고 만족할 줄 알아요.",
+    "story": [
+      "더 큰 장난감을 갖고 싶었지만 지금 가진 것도 소중했어요.",
+      "감사하는 마음으로 즐겁게 놀았지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "安",
+        "hun": "편안할",
+        "eum": "안"
+      },
+      {
+        "char": "分",
+        "hun": "분수",
+        "eum": "분"
+      },
+      {
+        "char": "知",
+        "hun": "알",
+        "eum": "지"
+      },
+      {
+        "char": "足",
+        "hun": "족할",
+        "eum": "족"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "安分",
+        "reading": "안분",
+        "meaning": "편안할 · 분수"
+      },
+      {
+        "hanja": "知足",
+        "reading": "지족",
+        "meaning": "알 · 족할"
+      }
+    ],
+    "tableQuestion": "오늘 안분지족이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 안분지족을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "JQ4sTHlCrhM",
+    "youtubeUrl": "https://www.youtube.com/shorts/JQ4sTHlCrhM",
+    "quiz": {
+      "situation": "더 큰 장난감을 갖고 싶었지만 지금 가진 것도 소중했어요. 감사하는 마음으로 즐겁게 놀았지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "중도하차",
+        "안분지족",
+        "진인사대천명",
+        "대기만성"
+      ],
+      "answer": "안분지족",
+      "hintInitial": "ㅇㅂㅈㅈ"
+    }
+  },
+  {
+    "id": 12,
+    "code": "12",
+    "pack": 1,
+    "packName": "마음·태도",
+    "title": "진인사대천명",
+    "hanja": "盡人事待天命",
+    "summary": "할 수 있는 일을 다하고 결과를 기다려요.",
+    "story": [
+      "발표를 위해 자료를 모으고 여러 번 연습했어요.",
+      "이제 할 일을 다했으니 결과는 차분히 기다려요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "盡",
+        "hun": "다할",
+        "eum": "진"
+      },
+      {
+        "char": "人",
+        "hun": "사람",
+        "eum": "인"
+      },
+      {
+        "char": "事",
+        "hun": "일",
+        "eum": "사"
+      },
+      {
+        "char": "待",
+        "hun": "기다릴",
+        "eum": "대"
+      },
+      {
+        "char": "天",
+        "hun": "하늘",
+        "eum": "천"
+      },
+      {
+        "char": "命",
+        "hun": "명령",
+        "eum": "명"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "盡人事",
+        "reading": "진인사",
+        "meaning": "사람이 할 일을 다하고"
+      },
+      {
+        "hanja": "待天命",
+        "reading": "대천명",
+        "meaning": "하늘의 뜻을 기다림"
+      }
+    ],
+    "tableQuestion": "오늘 진인사대천명이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 진인사대천명을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "PTOgQLrvdto",
+    "youtubeUrl": "https://www.youtube.com/shorts/PTOgQLrvdto",
+    "quiz": {
+      "situation": "발표를 위해 자료를 모으고 여러 번 연습했어요. 이제 할 일을 다했으니 결과는 차분히 기다려요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "진인사대천명",
+        "일석이조",
+        "백전백승",
+        "자포자기"
+      ],
+      "answer": "진인사대천명",
+      "hintInitial": "ㅈㅇㅅㄷㅊㅁ"
+    }
+  },
+  {
+    "id": 13,
+    "code": "13",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "역지사지",
+    "hanja": "易地思之",
+    "summary": "상대방의 입장에서 생각해요.",
+    "story": [
+      "친구가 약속에 늦어 화가 났어요.",
+      "친구의 사정을 들어 보고 마음을 헤아려 보았지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "易",
+        "hun": "바꿀",
+        "eum": "역"
+      },
+      {
+        "char": "地",
+        "hun": "땅",
+        "eum": "지"
+      },
+      {
+        "char": "思",
+        "hun": "생각할",
+        "eum": "사"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "易地",
+        "reading": "역지",
+        "meaning": "바꿀 · 땅"
+      },
+      {
+        "hanja": "思之",
+        "reading": "사지",
+        "meaning": "생각할 · 갈"
+      }
+    ],
+    "tableQuestion": "오늘 역지사지라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 역지사지를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "p19KXgWyeIU",
+    "youtubeUrl": "https://www.youtube.com/shorts/p19KXgWyeIU",
+    "quiz": {
+      "situation": "친구가 약속에 늦어 화가 났어요. 친구의 사정을 들어 보고 마음을 헤아려 보았지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "동고동락",
+        "이심전심",
+        "군계일학",
+        "역지사지"
+      ],
+      "answer": "역지사지",
+      "hintInitial": "ㅇㅈㅅㅈ"
+    }
+  },
+  {
+    "id": 14,
+    "code": "14",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "동고동락",
+    "hanja": "同苦同樂",
+    "summary": "괴로움과 즐거움을 함께 나누어요.",
+    "story": [
+      "친구와 힘든 연습을 함께하고 공연도 함께 마쳤어요.",
+      "어려울 때도 기쁠 때도 곁에 있었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "同",
+        "hun": "한가지",
+        "eum": "동"
+      },
+      {
+        "char": "苦",
+        "hun": "괴로울",
+        "eum": "고"
+      },
+      {
+        "char": "同",
+        "hun": "한가지",
+        "eum": "동"
+      },
+      {
+        "char": "樂",
+        "hun": "즐길",
+        "eum": "락"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "同苦",
+        "reading": "동고",
+        "meaning": "한가지 · 괴로울"
+      },
+      {
+        "hanja": "同樂",
+        "reading": "동락",
+        "meaning": "한가지 · 즐길"
+      }
+    ],
+    "tableQuestion": "오늘 동고동락이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 동고동락을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "ha_imyuRhk0",
+    "youtubeUrl": "https://www.youtube.com/shorts/ha_imyuRhk0",
+    "quiz": {
+      "situation": "친구와 힘든 연습을 함께하고 공연도 함께 마쳤어요. 어려울 때도 기쁠 때도 곁에 있었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "화기애애",
+        "팔방미인",
+        "동고동락",
+        "죽마고우"
+      ],
+      "answer": "동고동락",
+      "hintInitial": "ㄷㄱㄷㄹ"
+    }
+  },
+  {
+    "id": 15,
+    "code": "15",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "죽마고우",
+    "hanja": "竹馬故友",
+    "summary": "어릴 때부터 사귄 오래된 친구예요.",
+    "story": [
+      "어릴 적 함께 뛰어놀던 두 친구가 다시 만났어요.",
+      "시간이 흘러도 우정을 간직했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "竹",
+        "hun": "대나무",
+        "eum": "죽"
+      },
+      {
+        "char": "馬",
+        "hun": "말",
+        "eum": "마"
+      },
+      {
+        "char": "故",
+        "hun": "옛",
+        "eum": "고"
+      },
+      {
+        "char": "友",
+        "hun": "벗",
+        "eum": "우"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "竹馬",
+        "reading": "죽마",
+        "meaning": "대나무 · 말"
+      },
+      {
+        "hanja": "故友",
+        "reading": "고우",
+        "meaning": "옛 · 벗"
+      }
+    ],
+    "tableQuestion": "오늘 죽마고우라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 죽마고우를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "m0mIkB7QXBI",
+    "youtubeUrl": "https://www.youtube.com/shorts/m0mIkB7QXBI",
+    "quiz": {
+      "situation": "어릴 적 함께 뛰어놀던 두 친구가 다시 만났어요. 시간이 흘러도 우정을 간직했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "유유상종",
+        "죽마고우",
+        "금상첨화",
+        "동문서답"
+      ],
+      "answer": "죽마고우",
+      "hintInitial": "ㅈㅁㄱㅇ"
+    }
+  },
+  {
+    "id": 16,
+    "code": "16",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "금상첨화",
+    "hanja": "錦上添花",
+    "summary": "좋은 일에 더 좋은 일이 보태져요.",
+    "story": [
+      "맛있는 케이크가 있었는데 친구가 예쁜 장식도 올렸어요.",
+      "이미 좋은 것이 더 좋아졌지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "錦",
+        "hun": "비단",
+        "eum": "금"
+      },
+      {
+        "char": "上",
+        "hun": "위",
+        "eum": "상"
+      },
+      {
+        "char": "添",
+        "hun": "더할",
+        "eum": "첨"
+      },
+      {
+        "char": "花",
+        "hun": "꽃",
+        "eum": "화"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "錦上",
+        "reading": "금상",
+        "meaning": "비단 · 위"
+      },
+      {
+        "hanja": "添花",
+        "reading": "첨화",
+        "meaning": "더할 · 꽃"
+      }
+    ],
+    "tableQuestion": "오늘 금상첨화라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 금상첨화를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "ftO93B10HzA",
+    "youtubeUrl": "https://www.youtube.com/shorts/ftO93B10HzA",
+    "quiz": {
+      "situation": "맛있는 케이크가 있었는데 친구가 예쁜 장식도 올렸어요. 이미 좋은 것이 더 좋아졌지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "금상첨화",
+        "상부상조",
+        "막역지우",
+        "역지사지"
+      ],
+      "answer": "금상첨화",
+      "hintInitial": "ㄱㅅㅊㅎ"
+    }
+  },
+  {
+    "id": 17,
+    "code": "17",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "상부상조",
+    "hanja": "相扶相助",
+    "summary": "서로 돕고 힘을 보태요.",
+    "story": [
+      "한 친구가 책을 들고 다른 친구는 문을 잡아 주었어요.",
+      "서로 도우니 일이 쉬워졌어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "相",
+        "hun": "서로",
+        "eum": "상"
+      },
+      {
+        "char": "扶",
+        "hun": "도울",
+        "eum": "부"
+      },
+      {
+        "char": "相",
+        "hun": "서로",
+        "eum": "상"
+      },
+      {
+        "char": "助",
+        "hun": "도울",
+        "eum": "조"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "相扶",
+        "reading": "상부",
+        "meaning": "서로 · 도울"
+      },
+      {
+        "hanja": "相助",
+        "reading": "상조",
+        "meaning": "서로 · 도울"
+      }
+    ],
+    "tableQuestion": "오늘 상부상조라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 상부상조를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "W-AFsiZJL8g",
+    "youtubeUrl": "https://www.youtube.com/shorts/W-AFsiZJL8g",
+    "quiz": {
+      "situation": "한 친구가 책을 들고 다른 친구는 문을 잡아 주었어요. 서로 도우니 일이 쉬워졌어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "이심전심",
+        "군계일학",
+        "동고동락",
+        "상부상조"
+      ],
+      "answer": "상부상조",
+      "hintInitial": "ㅅㅂㅅㅈ"
+    }
+  },
+  {
+    "id": 18,
+    "code": "18",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "이심전심",
+    "hanja": "以心傳心",
+    "summary": "말을 하지 않아도 마음이 통해요.",
+    "story": [
+      "친구가 힘들어 보이자 옆에 조용히 앉아 주었어요.",
+      "말없이도 서로의 마음을 알 수 있었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "以",
+        "hun": "써",
+        "eum": "이"
+      },
+      {
+        "char": "心",
+        "hun": "마음",
+        "eum": "심"
+      },
+      {
+        "char": "傳",
+        "hun": "전할",
+        "eum": "전"
+      },
+      {
+        "char": "心",
+        "hun": "마음",
+        "eum": "심"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "以心",
+        "reading": "이심",
+        "meaning": "써 · 마음"
+      },
+      {
+        "hanja": "傳心",
+        "reading": "전심",
+        "meaning": "전할 · 마음"
+      }
+    ],
+    "tableQuestion": "오늘 이심전심이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 이심전심을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "wXZv-C9vasc",
+    "youtubeUrl": "https://www.youtube.com/shorts/wXZv-C9vasc",
+    "quiz": {
+      "situation": "친구가 힘들어 보이자 옆에 조용히 앉아 주었어요. 말없이도 서로의 마음을 알 수 있었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "팔방미인",
+        "죽마고우",
+        "이심전심",
+        "화기애애"
+      ],
+      "answer": "이심전심",
+      "hintInitial": "ㅇㅅㅈㅅ"
+    }
+  },
+  {
+    "id": 19,
+    "code": "19",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "화기애애",
+    "hanja": "和氣靄靄",
+    "summary": "사이좋고 따뜻한 기운이 가득해요.",
+    "story": [
+      "가족이 둘러앉아 서로의 이야기를 들었어요.",
+      "웃음이 끊이지 않아 분위기가 포근했어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "和",
+        "hun": "화할",
+        "eum": "화"
+      },
+      {
+        "char": "氣",
+        "hun": "기운",
+        "eum": "기"
+      },
+      {
+        "char": "靄",
+        "hun": "아지랑이",
+        "eum": "애"
+      },
+      {
+        "char": "靄",
+        "hun": "아지랑이",
+        "eum": "애"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "和氣",
+        "reading": "화기",
+        "meaning": "화할 · 기운"
+      },
+      {
+        "hanja": "靄靄",
+        "reading": "애애",
+        "meaning": "아지랑이 · 아지랑이"
+      }
+    ],
+    "tableQuestion": "오늘 화기애애라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 화기애애를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "E9tQPXzG03A",
+    "youtubeUrl": "https://www.youtube.com/shorts/E9tQPXzG03A",
+    "quiz": {
+      "situation": "가족이 둘러앉아 서로의 이야기를 들었어요. 웃음이 끊이지 않아 분위기가 포근했어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "금상첨화",
+        "화기애애",
+        "동문서답",
+        "유유상종"
+      ],
+      "answer": "화기애애",
+      "hintInitial": "ㅎㄱㅇㅇ"
+    }
+  },
+  {
+    "id": 20,
+    "code": "20",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "동문서답",
+    "hanja": "東問西答",
+    "summary": "묻는 말과 전혀 다른 대답을 해요.",
+    "story": [
+      "친구가 몇 시냐고 물었는데 날씨가 좋다고 답했어요.",
+      "질문에 어긋난 대답이었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "東",
+        "hun": "동녘",
+        "eum": "동"
+      },
+      {
+        "char": "問",
+        "hun": "물을",
+        "eum": "문"
+      },
+      {
+        "char": "西",
+        "hun": "서녘",
+        "eum": "서"
+      },
+      {
+        "char": "答",
+        "hun": "대답할",
+        "eum": "답"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "東問",
+        "reading": "동문",
+        "meaning": "동녘 · 물을"
+      },
+      {
+        "hanja": "西答",
+        "reading": "서답",
+        "meaning": "서녘 · 대답할"
+      }
+    ],
+    "tableQuestion": "오늘 동문서답이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 동문서답을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "dlw59oE2kJ8",
+    "youtubeUrl": "https://www.youtube.com/shorts/dlw59oE2kJ8",
+    "quiz": {
+      "situation": "친구가 몇 시냐고 물었는데 날씨가 좋다고 답했어요. 질문에 어긋난 대답이었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "동문서답",
+        "막역지우",
+        "역지사지",
+        "상부상조"
+      ],
+      "answer": "동문서답",
+      "hintInitial": "ㄷㅁㅅㄷ"
+    }
+  },
+  {
+    "id": 21,
+    "code": "21",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "막역지우",
+    "hanja": "莫逆之友",
+    "summary": "마음이 잘 맞는 아주 친한 친구예요.",
+    "story": [
+      "두 친구는 서로를 깊이 믿었어요.",
+      "의견이 달라도 마음을 열고 이야기할 수 있었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "莫",
+        "hun": "없을",
+        "eum": "막"
+      },
+      {
+        "char": "逆",
+        "hun": "거스를",
+        "eum": "역"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "友",
+        "hun": "벗",
+        "eum": "우"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "莫逆",
+        "reading": "막역",
+        "meaning": "없을 · 거스를"
+      },
+      {
+        "hanja": "之友",
+        "reading": "지우",
+        "meaning": "갈 · 벗"
+      }
+    ],
+    "tableQuestion": "오늘 막역지우라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 막역지우를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "zWlnBdvctWs",
+    "youtubeUrl": "https://www.youtube.com/shorts/zWlnBdvctWs",
+    "quiz": {
+      "situation": "두 친구는 서로를 깊이 믿었어요. 의견이 달라도 마음을 열고 이야기할 수 있었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "군계일학",
+        "동고동락",
+        "이심전심",
+        "막역지우"
+      ],
+      "answer": "막역지우",
+      "hintInitial": "ㅁㅇㅈㅇ"
+    }
+  },
+  {
+    "id": 22,
+    "code": "22",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "군계일학",
+    "hanja": "群雞一鶴",
+    "summary": "여럿 가운데 유난히 뛰어난 사람이나 것이에요.",
+    "story": [
+      "여러 그림 중 한 그림이 눈에 쏙 들어왔어요.",
+      "무리 속의 학처럼 돋보였지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "群",
+        "hun": "무리",
+        "eum": "군"
+      },
+      {
+        "char": "雞",
+        "hun": "닭",
+        "eum": "계"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "鶴",
+        "hun": "학",
+        "eum": "학"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "群雞",
+        "reading": "군계",
+        "meaning": "무리 · 닭"
+      },
+      {
+        "hanja": "一鶴",
+        "reading": "일학",
+        "meaning": "한 · 학"
+      }
+    ],
+    "tableQuestion": "오늘 군계일학이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 군계일학을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "w94ebgppeRs",
+    "youtubeUrl": "https://www.youtube.com/shorts/w94ebgppeRs",
+    "quiz": {
+      "situation": "여러 그림 중 한 그림이 눈에 쏙 들어왔어요. 무리 속의 학처럼 돋보였지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "죽마고우",
+        "화기애애",
+        "군계일학",
+        "팔방미인"
+      ],
+      "answer": "군계일학",
+      "hintInitial": "ㄱㄱㅇㅎ"
+    }
+  },
+  {
+    "id": 23,
+    "code": "23",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "팔방미인",
+    "hanja": "八方美人",
+    "summary": "여러 방면에 재주가 뛰어난 사람이에요.",
+    "story": [
+      "친구는 노래도 하고 그림도 잘 그렸어요.",
+      "여러 활동에서 재능을 보여 주었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "八",
+        "hun": "여덟",
+        "eum": "팔"
+      },
+      {
+        "char": "方",
+        "hun": "방위",
+        "eum": "방"
+      },
+      {
+        "char": "美",
+        "hun": "아름다울",
+        "eum": "미"
+      },
+      {
+        "char": "人",
+        "hun": "사람",
+        "eum": "인"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "八方",
+        "reading": "팔방",
+        "meaning": "여덟 · 방위"
+      },
+      {
+        "hanja": "美人",
+        "reading": "미인",
+        "meaning": "아름다울 · 사람"
+      }
+    ],
+    "tableQuestion": "오늘 팔방미인이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 팔방미인을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "VFlYEJiVCGc",
+    "youtubeUrl": "https://www.youtube.com/shorts/VFlYEJiVCGc",
+    "quiz": {
+      "situation": "친구는 노래도 하고 그림도 잘 그렸어요. 여러 활동에서 재능을 보여 주었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "동문서답",
+        "팔방미인",
+        "유유상종",
+        "금상첨화"
+      ],
+      "answer": "팔방미인",
+      "hintInitial": "ㅍㅂㅁㅇ"
+    }
+  },
+  {
+    "id": 24,
+    "code": "24",
+    "pack": 2,
+    "packName": "친구·관계",
+    "title": "유유상종",
+    "hanja": "類類相從",
+    "summary": "비슷한 사람끼리 서로 모여요.",
+    "story": [
+      "책 읽기를 좋아하는 친구들이 모여 독서 모임을 만들었어요.",
+      "관심사가 비슷해 쉽게 친해졌지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "類",
+        "hun": "무리",
+        "eum": "유"
+      },
+      {
+        "char": "類",
+        "hun": "무리",
+        "eum": "유"
+      },
+      {
+        "char": "相",
+        "hun": "서로",
+        "eum": "상"
+      },
+      {
+        "char": "從",
+        "hun": "좇을",
+        "eum": "종"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "類類",
+        "reading": "유유",
+        "meaning": "무리 · 무리"
+      },
+      {
+        "hanja": "相從",
+        "reading": "상종",
+        "meaning": "서로 · 좇을"
+      }
+    ],
+    "tableQuestion": "오늘 유유상종이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 유유상종을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "RcESqEZrHyg",
+    "youtubeUrl": "https://www.youtube.com/shorts/RcESqEZrHyg",
+    "quiz": {
+      "situation": "책 읽기를 좋아하는 친구들이 모여 독서 모임을 만들었어요. 관심사가 비슷해 쉽게 친해졌지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "유유상종",
+        "역지사지",
+        "상부상조",
+        "막역지우"
+      ],
+      "answer": "유유상종",
+      "hintInitial": "ㅇㅇㅅㅈ"
+    }
+  },
+  {
+    "id": 25,
+    "code": "25",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "우공이산",
+    "hanja": "愚公移山",
+    "summary": "꾸준히 노력하면 큰일도 이룰 수 있어요.",
+    "story": [
+      "우공은 집 앞의 큰 산을 옮기기로 했어요.",
+      "모두가 어렵다고 했지만 매일 흙을 나르며 뜻을 이어 갔지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "愚",
+        "hun": "어리석을",
+        "eum": "우"
+      },
+      {
+        "char": "公",
+        "hun": "할아버지",
+        "eum": "공"
+      },
+      {
+        "char": "移",
+        "hun": "옮길",
+        "eum": "이"
+      },
+      {
+        "char": "山",
+        "hun": "뫼",
+        "eum": "산"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "愚公",
+        "reading": "우공",
+        "meaning": "어리석을 · 할아버지"
+      },
+      {
+        "hanja": "移山",
+        "reading": "이산",
+        "meaning": "옮길 · 뫼"
+      }
+    ],
+    "tableQuestion": "오늘 우공이산이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 우공이산을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "eHk5IlFReC0",
+    "youtubeUrl": "https://www.youtube.com/shorts/eHk5IlFReC0",
+    "quiz": {
+      "situation": "우공은 집 앞의 큰 산을 옮기기로 했어요. 모두가 어렵다고 했지만 매일 흙을 나르며 뜻을 이어 갔지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "형설지공",
+        "일취월장",
+        "적소성대",
+        "우공이산"
+      ],
+      "answer": "우공이산",
+      "hintInitial": "ㅇㄱㅇㅅ"
+    }
+  },
+  {
+    "id": 26,
+    "code": "26",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "형설지공",
+    "hanja": "螢雪之功",
+    "summary": "어려운 환경에서도 열심히 공부한 공이에요.",
+    "story": [
+      "옛사람들은 등불이 부족해 반딧불이나 눈빛을 빌려 공부했다고 해요.",
+      "작은 빛 아래서도 배움을 멈추지 않았지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "螢",
+        "hun": "반딧불",
+        "eum": "형"
+      },
+      {
+        "char": "雪",
+        "hun": "눈",
+        "eum": "설"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "功",
+        "hun": "공",
+        "eum": "공"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "螢雪",
+        "reading": "형설",
+        "meaning": "반딧불 · 눈"
+      },
+      {
+        "hanja": "之功",
+        "reading": "지공",
+        "meaning": "갈 · 공"
+      }
+    ],
+    "tableQuestion": "오늘 형설지공이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 형설지공을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "0asGy9ftTUA",
+    "youtubeUrl": "https://www.youtube.com/shorts/0asGy9ftTUA",
+    "quiz": {
+      "situation": "옛사람들은 등불이 부족해 반딧불이나 눈빛을 빌려 공부했다고 해요. 작은 빛 아래서도 배움을 멈추지 않았지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "천재일우",
+        "문무겸비",
+        "형설지공",
+        "청출어람"
+      ],
+      "answer": "형설지공",
+      "hintInitial": "ㅎㅅㅈㄱ"
+    }
+  },
+  {
+    "id": 27,
+    "code": "27",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "청출어람",
+    "hanja": "靑出於藍",
+    "summary": "제자가 스승보다 더 나아질 수 있어요.",
+    "story": [
+      "푸른 물감은 쪽풀에서 나오지만 쪽풀보다 더 푸르다고 해요.",
+      "배우고 익히면 가르쳐 준 사람을 넘어설 수도 있어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "靑",
+        "hun": "푸를",
+        "eum": "청"
+      },
+      {
+        "char": "出",
+        "hun": "날",
+        "eum": "출"
+      },
+      {
+        "char": "於",
+        "hun": "어조사",
+        "eum": "어"
+      },
+      {
+        "char": "藍",
+        "hun": "쪽",
+        "eum": "람"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "靑出",
+        "reading": "청출",
+        "meaning": "푸를 · 날"
+      },
+      {
+        "hanja": "於藍",
+        "reading": "어람",
+        "meaning": "어조사 · 쪽"
+      }
+    ],
+    "tableQuestion": "오늘 청출어람이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 청출어람을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "pkU4s7CdGlM",
+    "youtubeUrl": "https://www.youtube.com/shorts/pkU4s7CdGlM",
+    "quiz": {
+      "situation": "푸른 물감은 쪽풀에서 나오지만 쪽풀보다 더 푸르다고 해요. 배우고 익히면 가르쳐 준 사람을 넘어설 수도 있어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "지피지기",
+        "청출어람",
+        "온고지신",
+        "주마간산"
+      ],
+      "answer": "청출어람",
+      "hintInitial": "ㅊㅊㅇㄹ"
+    }
+  },
+  {
+    "id": 28,
+    "code": "28",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "온고지신",
+    "hanja": "溫故知新",
+    "summary": "옛것을 익혀 새로운 것을 알아요.",
+    "story": [
+      "전에 풀었던 문제를 다시 살펴봤어요.",
+      "예전 풀이를 돌아보니 새로운 방법이 떠올랐지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "溫",
+        "hun": "따뜻할",
+        "eum": "온"
+      },
+      {
+        "char": "故",
+        "hun": "옛",
+        "eum": "고"
+      },
+      {
+        "char": "知",
+        "hun": "알",
+        "eum": "지"
+      },
+      {
+        "char": "新",
+        "hun": "새",
+        "eum": "신"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "溫故",
+        "reading": "온고",
+        "meaning": "따뜻할 · 옛"
+      },
+      {
+        "hanja": "知新",
+        "reading": "지신",
+        "meaning": "알 · 새"
+      }
+    ],
+    "tableQuestion": "오늘 온고지신이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 온고지신을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "RuBKXvOQsUs",
+    "youtubeUrl": "https://www.youtube.com/shorts/RuBKXvOQsUs",
+    "quiz": {
+      "situation": "전에 풀었던 문제를 다시 살펴봤어요. 예전 풀이를 돌아보니 새로운 방법이 떠올랐지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "온고지신",
+        "백문이불여일견",
+        "다다익선",
+        "우공이산"
+      ],
+      "answer": "온고지신",
+      "hintInitial": "ㅇㄱㅈㅅ"
+    }
+  },
+  {
+    "id": 29,
+    "code": "29",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "백문이불여일견",
+    "hanja": "百聞不如一見",
+    "summary": "여러 번 듣는 것보다 한 번 보는 것이 나아요.",
+    "story": [
+      "바다 이야기를 많이 들었지만 직접 본 바다는 달랐어요.",
+      "눈으로 확인하니 더 잘 이해됐지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "百",
+        "hun": "일백",
+        "eum": "백"
+      },
+      {
+        "char": "聞",
+        "hun": "들을",
+        "eum": "문"
+      },
+      {
+        "char": "不",
+        "hun": "아닐",
+        "eum": "불"
+      },
+      {
+        "char": "如",
+        "hun": "같을",
+        "eum": "여"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "見",
+        "hun": "볼",
+        "eum": "견"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "百聞",
+        "reading": "백문",
+        "meaning": "백 번 듣는 것은"
+      },
+      {
+        "hanja": "不如一見",
+        "reading": "불여일견",
+        "meaning": "한 번 보는 것만 못함"
+      }
+    ],
+    "tableQuestion": "오늘 백문이불여일견이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 백문이불여일견을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "WxyfVMFK8Jc",
+    "youtubeUrl": "https://www.youtube.com/shorts/WxyfVMFK8Jc",
+    "quiz": {
+      "situation": "바다 이야기를 많이 들었지만 직접 본 바다는 달랐어요. 눈으로 확인하니 더 잘 이해됐지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "일취월장",
+        "적소성대",
+        "형설지공",
+        "백문이불여일견"
+      ],
+      "answer": "백문이불여일견",
+      "hintInitial": "ㅂㅁㅇㅂㅇㅇㄱ"
+    },
+    "relatedProverb": "백 번 듣는 것이 한 번 보는 것만 못하다"
+  },
+  {
+    "id": 30,
+    "code": "30",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "일취월장",
+    "hanja": "日就月將",
+    "summary": "날마다 달마다 실력이 자라요.",
+    "story": [
+      "처음에는 줄넘기를 두 번밖에 못 했어요.",
+      "매일 연습하니 한 달 뒤에는 훨씬 오래 뛰었어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "日",
+        "hun": "날",
+        "eum": "일"
+      },
+      {
+        "char": "就",
+        "hun": "나아갈",
+        "eum": "취"
+      },
+      {
+        "char": "月",
+        "hun": "달",
+        "eum": "월"
+      },
+      {
+        "char": "將",
+        "hun": "나아갈",
+        "eum": "장"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "日就",
+        "reading": "일취",
+        "meaning": "날 · 나아갈"
+      },
+      {
+        "hanja": "月將",
+        "reading": "월장",
+        "meaning": "달 · 나아갈"
+      }
+    ],
+    "tableQuestion": "오늘 일취월장이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 일취월장을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "1-r5M71gA3w",
+    "youtubeUrl": "https://www.youtube.com/shorts/1-r5M71gA3w",
+    "quiz": {
+      "situation": "처음에는 줄넘기를 두 번밖에 못 했어요. 매일 연습하니 한 달 뒤에는 훨씬 오래 뛰었어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "문무겸비",
+        "청출어람",
+        "일취월장",
+        "천재일우"
+      ],
+      "answer": "일취월장",
+      "hintInitial": "ㅇㅊㅇㅈ"
+    }
+  },
+  {
+    "id": 31,
+    "code": "31",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "천재일우",
+    "hanja": "千載一遇",
+    "summary": "좀처럼 만나기 어려운 좋은 기회예요.",
+    "story": [
+      "좋아하는 작가를 직접 만날 기회가 생겼어요.",
+      "다시 오기 어려운 기회라 설레었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "千",
+        "hun": "일천",
+        "eum": "천"
+      },
+      {
+        "char": "載",
+        "hun": "실을",
+        "eum": "재"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "遇",
+        "hun": "만날",
+        "eum": "우"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "千載",
+        "reading": "천재",
+        "meaning": "일천 · 실을"
+      },
+      {
+        "hanja": "一遇",
+        "reading": "일우",
+        "meaning": "한 · 만날"
+      }
+    ],
+    "tableQuestion": "오늘 천재일우라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 천재일우를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "MgIftd_kjc4",
+    "youtubeUrl": "https://www.youtube.com/shorts/MgIftd_kjc4",
+    "quiz": {
+      "situation": "좋아하는 작가를 직접 만날 기회가 생겼어요. 다시 오기 어려운 기회라 설레었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "온고지신",
+        "천재일우",
+        "주마간산",
+        "지피지기"
+      ],
+      "answer": "천재일우",
+      "hintInitial": "ㅊㅈㅇㅇ"
+    }
+  },
+  {
+    "id": 32,
+    "code": "32",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "주마간산",
+    "hanja": "走馬看山",
+    "summary": "자세히 보지 않고 겉만 대강 훑어요.",
+    "story": [
+      "박물관을 너무 빨리 지나가 작품을 기억하지 못했어요.",
+      "말을 타고 산을 스쳐 본 것과 같았지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "走",
+        "hun": "달릴",
+        "eum": "주"
+      },
+      {
+        "char": "馬",
+        "hun": "말",
+        "eum": "마"
+      },
+      {
+        "char": "看",
+        "hun": "볼",
+        "eum": "간"
+      },
+      {
+        "char": "山",
+        "hun": "뫼",
+        "eum": "산"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "走馬",
+        "reading": "주마",
+        "meaning": "달릴 · 말"
+      },
+      {
+        "hanja": "看山",
+        "reading": "간산",
+        "meaning": "볼 · 뫼"
+      }
+    ],
+    "tableQuestion": "오늘 주마간산이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 주마간산을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "vYJWRw0BQwE",
+    "youtubeUrl": "https://www.youtube.com/shorts/vYJWRw0BQwE",
+    "quiz": {
+      "situation": "박물관을 너무 빨리 지나가 작품을 기억하지 못했어요. 말을 타고 산을 스쳐 본 것과 같았지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "주마간산",
+        "다다익선",
+        "우공이산",
+        "백문이불여일견"
+      ],
+      "answer": "주마간산",
+      "hintInitial": "ㅈㅁㄱㅅ"
+    }
+  },
+  {
+    "id": 33,
+    "code": "33",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "다다익선",
+    "hanja": "多多益善",
+    "summary": "많으면 많을수록 더 좋아요.",
+    "story": [
+      "기부할 책을 모으자 많은 친구가 한 권씩 보탰어요.",
+      "책이 많아질수록 나눌 수 있는 사람도 늘었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "多",
+        "hun": "많을",
+        "eum": "다"
+      },
+      {
+        "char": "多",
+        "hun": "많을",
+        "eum": "다"
+      },
+      {
+        "char": "益",
+        "hun": "더할",
+        "eum": "익"
+      },
+      {
+        "char": "善",
+        "hun": "좋을",
+        "eum": "선"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "多多",
+        "reading": "다다",
+        "meaning": "많을 · 많을"
+      },
+      {
+        "hanja": "益善",
+        "reading": "익선",
+        "meaning": "더할 · 좋을"
+      }
+    ],
+    "tableQuestion": "오늘 다다익선이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 다다익선을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "QcvLgPDfsEU",
+    "youtubeUrl": "https://www.youtube.com/shorts/QcvLgPDfsEU",
+    "quiz": {
+      "situation": "기부할 책을 모으자 많은 친구가 한 권씩 보탰어요. 책이 많아질수록 나눌 수 있는 사람도 늘었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "적소성대",
+        "형설지공",
+        "일취월장",
+        "다다익선"
+      ],
+      "answer": "다다익선",
+      "hintInitial": "ㄷㄷㅇㅅ"
+    }
+  },
+  {
+    "id": 34,
+    "code": "34",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "적소성대",
+    "hanja": "積小成大",
+    "summary": "작은 것이 쌓여 큰 것을 이루어요.",
+    "story": [
+      "하루에 동전 하나씩 저금했어요.",
+      "시간이 지나자 큰돈이 되어 필요한 물건을 살 수 있었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "積",
+        "hun": "쌓을",
+        "eum": "적"
+      },
+      {
+        "char": "小",
+        "hun": "작을",
+        "eum": "소"
+      },
+      {
+        "char": "成",
+        "hun": "이룰",
+        "eum": "성"
+      },
+      {
+        "char": "大",
+        "hun": "큰",
+        "eum": "대"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "積小",
+        "reading": "적소",
+        "meaning": "쌓을 · 작을"
+      },
+      {
+        "hanja": "成大",
+        "reading": "성대",
+        "meaning": "이룰 · 큰"
+      }
+    ],
+    "tableQuestion": "오늘 적소성대라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 적소성대를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "I2BWLwnF6Xk",
+    "youtubeUrl": "https://www.youtube.com/shorts/I2BWLwnF6Xk",
+    "quiz": {
+      "situation": "하루에 동전 하나씩 저금했어요. 시간이 지나자 큰돈이 되어 필요한 물건을 살 수 있었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "청출어람",
+        "천재일우",
+        "적소성대",
+        "문무겸비"
+      ],
+      "answer": "적소성대",
+      "hintInitial": "ㅈㅅㅅㄷ"
+    }
+  },
+  {
+    "id": 35,
+    "code": "35",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "문무겸비",
+    "hanja": "文武兼備",
+    "summary": "학문과 무예를 함께 갖추어요.",
+    "story": [
+      "친구는 책을 즐겨 읽고 운동도 열심히 했어요.",
+      "여러 능력을 골고루 키워 갔지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "文",
+        "hun": "글월",
+        "eum": "문"
+      },
+      {
+        "char": "武",
+        "hun": "호반",
+        "eum": "무"
+      },
+      {
+        "char": "兼",
+        "hun": "겸할",
+        "eum": "겸"
+      },
+      {
+        "char": "備",
+        "hun": "갖출",
+        "eum": "비"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "文武",
+        "reading": "문무",
+        "meaning": "글월 · 호반"
+      },
+      {
+        "hanja": "兼備",
+        "reading": "겸비",
+        "meaning": "겸할 · 갖출"
+      }
+    ],
+    "tableQuestion": "오늘 문무겸비라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 문무겸비를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "MPKMOYVuyvk",
+    "youtubeUrl": "https://www.youtube.com/shorts/MPKMOYVuyvk",
+    "quiz": {
+      "situation": "친구는 책을 즐겨 읽고 운동도 열심히 했어요. 여러 능력을 골고루 키워 갔지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "주마간산",
+        "문무겸비",
+        "지피지기",
+        "온고지신"
+      ],
+      "answer": "문무겸비",
+      "hintInitial": "ㅁㅁㄱㅂ"
+    }
+  },
+  {
+    "id": 36,
+    "code": "36",
+    "pack": 3,
+    "packName": "공부·노력",
+    "title": "지피지기",
+    "hanja": "知彼知己",
+    "summary": "상대와 자신을 모두 잘 알아요.",
+    "story": [
+      "경기에 앞서 상대 팀의 장점과 우리 팀의 강점을 살폈어요.",
+      "알고 준비하니 계획을 세우기 쉬웠지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "知",
+        "hun": "알",
+        "eum": "지"
+      },
+      {
+        "char": "彼",
+        "hun": "저",
+        "eum": "피"
+      },
+      {
+        "char": "知",
+        "hun": "알",
+        "eum": "지"
+      },
+      {
+        "char": "己",
+        "hun": "자기",
+        "eum": "기"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "知彼",
+        "reading": "지피",
+        "meaning": "알 · 저"
+      },
+      {
+        "hanja": "知己",
+        "reading": "지기",
+        "meaning": "알 · 자기"
+      }
+    ],
+    "tableQuestion": "오늘 지피지기라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 지피지기를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "vd2T72Swzns",
+    "youtubeUrl": "https://www.youtube.com/shorts/vd2T72Swzns",
+    "quiz": {
+      "situation": "경기에 앞서 상대 팀의 장점과 우리 팀의 강점을 살폈어요. 알고 준비하니 계획을 세우기 쉬웠지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "지피지기",
+        "우공이산",
+        "백문이불여일견",
+        "다다익선"
+      ],
+      "answer": "지피지기",
+      "hintInitial": "ㅈㅍㅈㄱ"
+    }
+  },
+  {
+    "id": 37,
+    "code": "37",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "어부지리",
+    "hanja": "漁夫之利",
+    "summary": "둘이 다투는 사이에 다른 이가 이익을 얻어요.",
+    "story": [
+      "조개와 도요새가 서로 놓지 않아 다투었어요.",
+      "지나가던 어부가 둘 다 잡았다는 이야기예요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "漁",
+        "hun": "고기잡을",
+        "eum": "어"
+      },
+      {
+        "char": "夫",
+        "hun": "지아비",
+        "eum": "부"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "利",
+        "hun": "이로울",
+        "eum": "리"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "漁夫",
+        "reading": "어부",
+        "meaning": "고기잡을 · 지아비"
+      },
+      {
+        "hanja": "之利",
+        "reading": "지리",
+        "meaning": "갈 · 이로울"
+      }
+    ],
+    "tableQuestion": "오늘 어부지리라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 어부지리를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "YkTMKbMDh9k",
+    "youtubeUrl": "https://www.youtube.com/shorts/YkTMKbMDh9k",
+    "quiz": {
+      "situation": "조개와 도요새가 서로 놓지 않아 다투었어요. 지나가던 어부가 둘 다 잡았다는 이야기예요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "오합지졸",
+        "정저지와",
+        "용두사미",
+        "어부지리"
+      ],
+      "answer": "어부지리",
+      "hintInitial": "ㅇㅂㅈㄹ"
+    }
+  },
+  {
+    "id": 38,
+    "code": "38",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "오합지졸",
+    "hanja": "烏合之卒",
+    "summary": "질서 없이 모인 무리를 이르는 말이에요.",
+    "story": [
+      "팀원들이 각자 다른 방향으로 달렸어요.",
+      "계획 없이 모이기만 해서는 힘을 내기 어려웠지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "烏",
+        "hun": "까마귀",
+        "eum": "오"
+      },
+      {
+        "char": "合",
+        "hun": "합할",
+        "eum": "합"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "卒",
+        "hun": "병졸",
+        "eum": "졸"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "烏合",
+        "reading": "오합",
+        "meaning": "까마귀 · 합할"
+      },
+      {
+        "hanja": "之卒",
+        "reading": "지졸",
+        "meaning": "갈 · 병졸"
+      }
+    ],
+    "tableQuestion": "오늘 오합지졸이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 오합지졸을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "KU8ih1Gj_yg",
+    "youtubeUrl": "https://www.youtube.com/shorts/KU8ih1Gj_yg",
+    "quiz": {
+      "situation": "팀원들이 각자 다른 방향으로 달렸어요. 계획 없이 모이기만 해서는 힘을 내기 어려웠지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "조삼모사",
+        "사면초가",
+        "오합지졸",
+        "새옹지마"
+      ],
+      "answer": "오합지졸",
+      "hintInitial": "ㅇㅎㅈㅈ"
+    }
+  },
+  {
+    "id": 39,
+    "code": "39",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "새옹지마",
+    "hanja": "塞翁之馬",
+    "summary": "좋고 나쁜 일은 쉽게 단정할 수 없어요.",
+    "story": [
+      "변방 노인의 말이 달아나자 모두 걱정했어요.",
+      "그런데 말이 다른 말을 데려오기도 하며 일이 계속 바뀌었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "塞",
+        "hun": "변방",
+        "eum": "새"
+      },
+      {
+        "char": "翁",
+        "hun": "늙은이",
+        "eum": "옹"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "馬",
+        "hun": "말",
+        "eum": "마"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "塞翁",
+        "reading": "새옹",
+        "meaning": "변방 · 늙은이"
+      },
+      {
+        "hanja": "之馬",
+        "reading": "지마",
+        "meaning": "갈 · 말"
+      }
+    ],
+    "tableQuestion": "오늘 새옹지마라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 새옹지마를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "_xvbgmbb59E",
+    "youtubeUrl": "https://www.youtube.com/shorts/_xvbgmbb59E",
+    "quiz": {
+      "situation": "변방 노인의 말이 달아나자 모두 걱정했어요. 그런데 말이 다른 말을 데려오기도 하며 일이 계속 바뀌었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "와신상담",
+        "새옹지마",
+        "전화위복",
+        "학수고대"
+      ],
+      "answer": "새옹지마",
+      "hintInitial": "ㅅㅇㅈㅁ"
+    }
+  },
+  {
+    "id": 40,
+    "code": "40",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "전화위복",
+    "hanja": "轉禍爲福",
+    "summary": "나쁜 일이 바뀌어 좋은 일이 돼요.",
+    "story": [
+      "비 때문에 소풍이 미뤄졌어요.",
+      "다음 날 맑은 날씨에 더 즐겁게 다녀왔지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "轉",
+        "hun": "구를",
+        "eum": "전"
+      },
+      {
+        "char": "禍",
+        "hun": "재앙",
+        "eum": "화"
+      },
+      {
+        "char": "爲",
+        "hun": "할",
+        "eum": "위"
+      },
+      {
+        "char": "福",
+        "hun": "복",
+        "eum": "복"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "轉禍",
+        "reading": "전화",
+        "meaning": "구를 · 재앙"
+      },
+      {
+        "hanja": "爲福",
+        "reading": "위복",
+        "meaning": "할 · 복"
+      }
+    ],
+    "tableQuestion": "오늘 전화위복이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 전화위복을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "uNuiMlDfJ3k",
+    "youtubeUrl": "https://www.youtube.com/shorts/uNuiMlDfJ3k",
+    "quiz": {
+      "situation": "비 때문에 소풍이 미뤄졌어요. 다음 날 맑은 날씨에 더 즐겁게 다녀왔지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "전화위복",
+        "구사일생",
+        "호시탐탐",
+        "어부지리"
+      ],
+      "answer": "전화위복",
+      "hintInitial": "ㅈㅎㅇㅂ"
+    }
+  },
+  {
+    "id": 41,
+    "code": "41",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "구사일생",
+    "hanja": "九死一生",
+    "summary": "아주 위험한 고비에서 간신히 살아나요.",
+    "story": [
+      "물살이 센 곳에서 길을 잃을 뻔했어요.",
+      "도움을 받아 가까스로 안전한 곳에 도착했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "九",
+        "hun": "아홉",
+        "eum": "구"
+      },
+      {
+        "char": "死",
+        "hun": "죽을",
+        "eum": "사"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "生",
+        "hun": "살",
+        "eum": "생"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "九死",
+        "reading": "구사",
+        "meaning": "아홉 · 죽을"
+      },
+      {
+        "hanja": "一生",
+        "reading": "일생",
+        "meaning": "한 · 살"
+      }
+    ],
+    "tableQuestion": "오늘 구사일생이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 구사일생을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "1pefwGrUP2s",
+    "youtubeUrl": "https://www.youtube.com/shorts/1pefwGrUP2s",
+    "quiz": {
+      "situation": "물살이 센 곳에서 길을 잃을 뻔했어요. 도움을 받아 가까스로 안전한 곳에 도착했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "정저지와",
+        "용두사미",
+        "오합지졸",
+        "구사일생"
+      ],
+      "answer": "구사일생",
+      "hintInitial": "ㄱㅅㅇㅅ"
+    }
+  },
+  {
+    "id": 42,
+    "code": "42",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "정저지와",
+    "hanja": "井底之蛙",
+    "summary": "좁은 세상만 알고 넓은 세상을 모르는 모습을 말해요.",
+    "story": [
+      "우물 안 개구리는 우물 위의 작은 하늘만 보았어요.",
+      "밖에 나가면 더 넓은 세상이 펼쳐져 있지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "井",
+        "hun": "우물",
+        "eum": "정"
+      },
+      {
+        "char": "底",
+        "hun": "밑",
+        "eum": "저"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      },
+      {
+        "char": "蛙",
+        "hun": "개구리",
+        "eum": "와"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "井底",
+        "reading": "정저",
+        "meaning": "우물 · 밑"
+      },
+      {
+        "hanja": "之蛙",
+        "reading": "지와",
+        "meaning": "갈 · 개구리"
+      }
+    ],
+    "tableQuestion": "오늘 정저지와라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 정저지와를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "R9aOlIbiUoU",
+    "youtubeUrl": "https://www.youtube.com/shorts/R9aOlIbiUoU",
+    "quiz": {
+      "situation": "우물 안 개구리는 우물 위의 작은 하늘만 보았어요. 밖에 나가면 더 넓은 세상이 펼쳐져 있지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "사면초가",
+        "새옹지마",
+        "정저지와",
+        "조삼모사"
+      ],
+      "answer": "정저지와",
+      "hintInitial": "ㅈㅈㅈㅇ"
+    },
+    "relatedProverb": "우물 안 개구리"
+  },
+  {
+    "id": 43,
+    "code": "43",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "조삼모사",
+    "hanja": "朝三暮四",
+    "summary": "눈앞의 차이만 보고 속아 넘어가요.",
+    "story": [
+      "원숭이에게 아침에 도토리 세 개, 저녁에 네 개를 준다고 했어요.",
+      "순서를 바꾸자 총수는 같은데도 좋아했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "朝",
+        "hun": "아침",
+        "eum": "조"
+      },
+      {
+        "char": "三",
+        "hun": "셋",
+        "eum": "삼"
+      },
+      {
+        "char": "暮",
+        "hun": "저물",
+        "eum": "모"
+      },
+      {
+        "char": "四",
+        "hun": "넷",
+        "eum": "사"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "朝三",
+        "reading": "조삼",
+        "meaning": "아침 · 셋"
+      },
+      {
+        "hanja": "暮四",
+        "reading": "모사",
+        "meaning": "저물 · 넷"
+      }
+    ],
+    "tableQuestion": "오늘 조삼모사라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 조삼모사를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "nEbPi8WNniM",
+    "youtubeUrl": "https://www.youtube.com/shorts/nEbPi8WNniM",
+    "quiz": {
+      "situation": "원숭이에게 아침에 도토리 세 개, 저녁에 네 개를 준다고 했어요. 순서를 바꾸자 총수는 같은데도 좋아했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "전화위복",
+        "조삼모사",
+        "학수고대",
+        "와신상담"
+      ],
+      "answer": "조삼모사",
+      "hintInitial": "ㅈㅅㅁㅅ"
+    }
+  },
+  {
+    "id": 44,
+    "code": "44",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "학수고대",
+    "hanja": "鶴首苦待",
+    "summary": "목을 길게 빼고 몹시 기다려요.",
+    "story": [
+      "친구가 오는 날, 창밖을 계속 내다봤어요.",
+      "학처럼 목을 길게 빼고 기다리는 마음이었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "鶴",
+        "hun": "학",
+        "eum": "학"
+      },
+      {
+        "char": "首",
+        "hun": "머리",
+        "eum": "수"
+      },
+      {
+        "char": "苦",
+        "hun": "괴로울",
+        "eum": "고"
+      },
+      {
+        "char": "待",
+        "hun": "기다릴",
+        "eum": "대"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "鶴首",
+        "reading": "학수",
+        "meaning": "학 · 머리"
+      },
+      {
+        "hanja": "苦待",
+        "reading": "고대",
+        "meaning": "괴로울 · 기다릴"
+      }
+    ],
+    "tableQuestion": "오늘 학수고대라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 학수고대를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "XUO_DzuYRUw",
+    "youtubeUrl": "https://www.youtube.com/shorts/XUO_DzuYRUw",
+    "quiz": {
+      "situation": "친구가 오는 날, 창밖을 계속 내다봤어요. 학처럼 목을 길게 빼고 기다리는 마음이었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "학수고대",
+        "호시탐탐",
+        "어부지리",
+        "구사일생"
+      ],
+      "answer": "학수고대",
+      "hintInitial": "ㅎㅅㄱㄷ"
+    }
+  },
+  {
+    "id": 45,
+    "code": "45",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "호시탐탐",
+    "hanja": "虎視眈眈",
+    "summary": "기회를 노리며 날카롭게 지켜봐요.",
+    "story": [
+      "고양이가 장난감을 잡을 때를 기다렸어요.",
+      "호랑이처럼 눈을 떼지 않고 기회를 살폈지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "虎",
+        "hun": "범",
+        "eum": "호"
+      },
+      {
+        "char": "視",
+        "hun": "볼",
+        "eum": "시"
+      },
+      {
+        "char": "眈",
+        "hun": "엿볼",
+        "eum": "탐"
+      },
+      {
+        "char": "眈",
+        "hun": "엿볼",
+        "eum": "탐"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "虎視",
+        "reading": "호시",
+        "meaning": "범 · 볼"
+      },
+      {
+        "hanja": "眈眈",
+        "reading": "탐탐",
+        "meaning": "엿볼 · 엿볼"
+      }
+    ],
+    "tableQuestion": "오늘 호시탐탐이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 호시탐탐을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "bhjHN41cOZY",
+    "youtubeUrl": "https://www.youtube.com/shorts/bhjHN41cOZY",
+    "quiz": {
+      "situation": "고양이가 장난감을 잡을 때를 기다렸어요. 호랑이처럼 눈을 떼지 않고 기회를 살폈지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "용두사미",
+        "오합지졸",
+        "정저지와",
+        "호시탐탐"
+      ],
+      "answer": "호시탐탐",
+      "hintInitial": "ㅎㅅㅌㅌ"
+    }
+  },
+  {
+    "id": 46,
+    "code": "46",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "용두사미",
+    "hanja": "龍頭蛇尾",
+    "summary": "처음은 거창하지만 끝은 흐지부지돼요.",
+    "story": [
+      "큰 계획을 세워 힘차게 시작했어요.",
+      "하지만 마무리할 때는 힘이 빠져 제대로 끝내지 못했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "龍",
+        "hun": "용",
+        "eum": "용"
+      },
+      {
+        "char": "頭",
+        "hun": "머리",
+        "eum": "두"
+      },
+      {
+        "char": "蛇",
+        "hun": "뱀",
+        "eum": "사"
+      },
+      {
+        "char": "尾",
+        "hun": "꼬리",
+        "eum": "미"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "龍頭",
+        "reading": "용두",
+        "meaning": "용 · 머리"
+      },
+      {
+        "hanja": "蛇尾",
+        "reading": "사미",
+        "meaning": "뱀 · 꼬리"
+      }
+    ],
+    "tableQuestion": "오늘 용두사미라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 용두사미를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "Vgi6jB3fEAA",
+    "youtubeUrl": "https://www.youtube.com/shorts/Vgi6jB3fEAA",
+    "quiz": {
+      "situation": "큰 계획을 세워 힘차게 시작했어요. 하지만 마무리할 때는 힘이 빠져 제대로 끝내지 못했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "새옹지마",
+        "조삼모사",
+        "용두사미",
+        "사면초가"
+      ],
+      "answer": "용두사미",
+      "hintInitial": "ㅇㄷㅅㅁ"
+    }
+  },
+  {
+    "id": 47,
+    "code": "47",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "사면초가",
+    "hanja": "四面楚歌",
+    "summary": "사방이 적에게 둘러싸여 몹시 어려운 처지예요.",
+    "story": [
+      "도움을 청할 곳이 없고 사방에서 압박이 느껴졌어요.",
+      "어느 쪽으로 가도 어려운 상황이었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "四",
+        "hun": "넉",
+        "eum": "사"
+      },
+      {
+        "char": "面",
+        "hun": "낯",
+        "eum": "면"
+      },
+      {
+        "char": "楚",
+        "hun": "초나라",
+        "eum": "초"
+      },
+      {
+        "char": "歌",
+        "hun": "노래",
+        "eum": "가"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "四面",
+        "reading": "사면",
+        "meaning": "넉 · 낯"
+      },
+      {
+        "hanja": "楚歌",
+        "reading": "초가",
+        "meaning": "초나라 · 노래"
+      }
+    ],
+    "tableQuestion": "오늘 사면초가라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 사면초가를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "8NMoTHWLLnE",
+    "youtubeUrl": "https://www.youtube.com/shorts/8NMoTHWLLnE",
+    "quiz": {
+      "situation": "도움을 청할 곳이 없고 사방에서 압박이 느껴졌어요. 어느 쪽으로 가도 어려운 상황이었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "학수고대",
+        "사면초가",
+        "와신상담",
+        "전화위복"
+      ],
+      "answer": "사면초가",
+      "hintInitial": "ㅅㅁㅊㄱ"
+    }
+  },
+  {
+    "id": 48,
+    "code": "48",
+    "pack": 4,
+    "packName": "동물·자연",
+    "title": "와신상담",
+    "hanja": "臥薪嘗膽",
+    "summary": "목표를 위해 고생을 참고 견뎌요.",
+    "story": [
+      "옛사람은 힘든 일을 잊지 않으려고 거친 곳에서 자고 쓴맛을 보았다고 해요.",
+      "목표를 기억하며 어려움을 견뎠지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "臥",
+        "hun": "누울",
+        "eum": "와"
+      },
+      {
+        "char": "薪",
+        "hun": "섶",
+        "eum": "신"
+      },
+      {
+        "char": "嘗",
+        "hun": "맛볼",
+        "eum": "상"
+      },
+      {
+        "char": "膽",
+        "hun": "쓸개",
+        "eum": "담"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "臥薪",
+        "reading": "와신",
+        "meaning": "누울 · 섶"
+      },
+      {
+        "hanja": "嘗膽",
+        "reading": "상담",
+        "meaning": "맛볼 · 쓸개"
+      }
+    ],
+    "tableQuestion": "오늘 와신상담이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 와신상담을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "sSKU09AMcs8",
+    "youtubeUrl": "https://www.youtube.com/shorts/sSKU09AMcs8",
+    "quiz": {
+      "situation": "옛사람은 힘든 일을 잊지 않으려고 거친 곳에서 자고 쓴맛을 보았다고 해요. 목표를 기억하며 어려움을 견뎠지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "와신상담",
+        "어부지리",
+        "구사일생",
+        "호시탐탐"
+      ],
+      "answer": "와신상담",
+      "hintInitial": "ㅇㅅㅅㄷ"
+    }
+  },
+  {
+    "id": 49,
+    "code": "49",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "소탐대실",
+    "hanja": "小貪大失",
+    "summary": "작은 이익을 탐하다 큰 것을 잃어요.",
+    "story": [
+      "눈앞의 작은 간식을 먼저 차지하려다 친구와의 약속을 깼어요.",
+      "작은 이득 때문에 더 소중한 신뢰를 잃었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "小",
+        "hun": "작을",
+        "eum": "소"
+      },
+      {
+        "char": "貪",
+        "hun": "탐낼",
+        "eum": "탐"
+      },
+      {
+        "char": "大",
+        "hun": "큰",
+        "eum": "대"
+      },
+      {
+        "char": "失",
+        "hun": "잃을",
+        "eum": "실"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "小貪",
+        "reading": "소탐",
+        "meaning": "작을 · 탐낼"
+      },
+      {
+        "hanja": "大失",
+        "reading": "대실",
+        "meaning": "큰 · 잃을"
+      }
+    ],
+    "tableQuestion": "오늘 소탐대실이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 소탐대실을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "93nukuLRtoY",
+    "youtubeUrl": "https://www.youtube.com/shorts/93nukuLRtoY",
+    "quiz": {
+      "situation": "눈앞의 작은 간식을 먼저 차지하려다 친구와의 약속을 깼어요. 작은 이득 때문에 더 소중한 신뢰를 잃었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "각주구검",
+        "거안사위",
+        "금시초문",
+        "소탐대실"
+      ],
+      "answer": "소탐대실",
+      "hintInitial": "ㅅㅌㄷㅅ"
+    }
+  },
+  {
+    "id": 50,
+    "code": "50",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "각주구검",
+    "hanja": "刻舟求劍",
+    "summary": "변한 상황을 모르고 옛 방법만 고집해요.",
+    "story": [
+      "배에서 칼을 떨어뜨린 사람이 배에 표시를 해 두었어요.",
+      "배가 움직인 뒤 그 표시 아래 물을 찾아도 칼은 없겠지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "刻",
+        "hun": "새길",
+        "eum": "각"
+      },
+      {
+        "char": "舟",
+        "hun": "배",
+        "eum": "주"
+      },
+      {
+        "char": "求",
+        "hun": "구할",
+        "eum": "구"
+      },
+      {
+        "char": "劍",
+        "hun": "칼",
+        "eum": "검"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "刻舟",
+        "reading": "각주",
+        "meaning": "새길 · 배"
+      },
+      {
+        "hanja": "求劍",
+        "reading": "구검",
+        "meaning": "구할 · 칼"
+      }
+    ],
+    "tableQuestion": "오늘 각주구검이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 각주구검을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "PIxMiNYyubg",
+    "youtubeUrl": "https://www.youtube.com/shorts/PIxMiNYyubg",
+    "quiz": {
+      "situation": "배에서 칼을 떨어뜨린 사람이 배에 표시를 해 두었어요. 배가 움직인 뒤 그 표시 아래 물을 찾아도 칼은 없겠지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "결자해지",
+        "좌충우돌",
+        "각주구검",
+        "과유불급"
+      ],
+      "answer": "각주구검",
+      "hintInitial": "ㄱㅈㄱㄱ"
+    }
+  },
+  {
+    "id": 51,
+    "code": "51",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "과유불급",
+    "hanja": "過猶不及",
+    "summary": "지나친 것은 모자란 것과 같아요.",
+    "story": [
+      "옛날 공자의 제자 자공이 두 사람 중 누가 더 나은지 물었어요.",
+      "공자는 한 사람은 지나치고 다른 사람은 모자라며, 지나친 것도 모자란 것과 같다고 했어요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "過",
+        "hun": "지날",
+        "eum": "과"
+      },
+      {
+        "char": "猶",
+        "hun": "같을",
+        "eum": "유"
+      },
+      {
+        "char": "不",
+        "hun": "아닐",
+        "eum": "불"
+      },
+      {
+        "char": "及",
+        "hun": "미칠",
+        "eum": "급"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "過猶",
+        "reading": "과유",
+        "meaning": "지나친 것은"
+      },
+      {
+        "hanja": "不及",
+        "reading": "불급",
+        "meaning": "모자란 것과 같음"
+      }
+    ],
+    "tableQuestion": "오늘 너무 지나쳤던 것 하나는 무엇이었나요?",
+    "tableMission": "내일은 어떻게 적당히 해 볼지 가족과 함께 정해 보세요.",
+    "youtubeId": "KBpTiYWRA-A",
+    "youtubeUrl": "https://www.youtube.com/shorts/KBpTiYWRA-A",
+    "quiz": {
+      "situation": "옛날 공자의 제자 자공이 두 사람 중 누가 더 나은지 물었어요. 공자는 한 사람은 지나치고 다른 사람은 모자라며, 지나친 것도 모자란 것과 같다고 했어요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "명약관화",
+        "과유불급",
+        "언행일치",
+        "인과응보"
+      ],
+      "answer": "과유불급",
+      "hintInitial": "ㄱㅇㅂㄱ"
+    }
+  },
+  {
+    "id": 52,
+    "code": "52",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "언행일치",
+    "hanja": "言行一致",
+    "summary": "말과 행동이 서로 같아요.",
+    "story": [
+      "쓰레기를 줍겠다고 말한 뒤 실제로 길의 쓰레기를 주웠어요.",
+      "한 말과 행동이 일치했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "言",
+        "hun": "말씀",
+        "eum": "언"
+      },
+      {
+        "char": "行",
+        "hun": "다닐",
+        "eum": "행"
+      },
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "致",
+        "hun": "같을",
+        "eum": "치"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "言行",
+        "reading": "언행",
+        "meaning": "말씀 · 다닐"
+      },
+      {
+        "hanja": "一致",
+        "reading": "일치",
+        "meaning": "한 · 같을"
+      }
+    ],
+    "tableQuestion": "오늘 언행일치라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 언행일치를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "Y2SCfUk-D5M",
+    "youtubeUrl": "https://www.youtube.com/shorts/Y2SCfUk-D5M",
+    "quiz": {
+      "situation": "쓰레기를 줍겠다고 말한 뒤 실제로 길의 쓰레기를 주웠어요. 한 말과 행동이 일치했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "언행일치",
+        "자업자득",
+        "일거양득",
+        "소탐대실"
+      ],
+      "answer": "언행일치",
+      "hintInitial": "ㅇㅎㅇㅊ"
+    }
+  },
+  {
+    "id": 53,
+    "code": "53",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "자업자득",
+    "hanja": "自業自得",
+    "summary": "자기가 한 일의 결과를 자기가 받아요.",
+    "story": [
+      "꾸준히 연습한 친구는 무대에서 자신 있게 발표했어요.",
+      "자기 행동이 결과로 돌아온 것이지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "自",
+        "hun": "스스로",
+        "eum": "자"
+      },
+      {
+        "char": "業",
+        "hun": "일",
+        "eum": "업"
+      },
+      {
+        "char": "自",
+        "hun": "스스로",
+        "eum": "자"
+      },
+      {
+        "char": "得",
+        "hun": "얻을",
+        "eum": "득"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "自業",
+        "reading": "자업",
+        "meaning": "스스로 · 일"
+      },
+      {
+        "hanja": "自得",
+        "reading": "자득",
+        "meaning": "스스로 · 얻을"
+      }
+    ],
+    "tableQuestion": "오늘 자업자득이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 자업자득을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "92FcMOUEPRY",
+    "youtubeUrl": "https://www.youtube.com/shorts/92FcMOUEPRY",
+    "quiz": {
+      "situation": "꾸준히 연습한 친구는 무대에서 자신 있게 발표했어요. 자기 행동이 결과로 돌아온 것이지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "거안사위",
+        "금시초문",
+        "각주구검",
+        "자업자득"
+      ],
+      "answer": "자업자득",
+      "hintInitial": "ㅈㅇㅈㄷ"
+    }
+  },
+  {
+    "id": 54,
+    "code": "54",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "거안사위",
+    "hanja": "居安思危",
+    "summary": "편안할 때에도 위험에 대비해요.",
+    "story": [
+      "날씨가 맑아도 비상 가방을 미리 점검했어요.",
+      "안전할 때 준비하면 어려울 때 도움이 돼요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "居",
+        "hun": "살",
+        "eum": "거"
+      },
+      {
+        "char": "安",
+        "hun": "편안할",
+        "eum": "안"
+      },
+      {
+        "char": "思",
+        "hun": "생각할",
+        "eum": "사"
+      },
+      {
+        "char": "危",
+        "hun": "위태할",
+        "eum": "위"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "居安",
+        "reading": "거안",
+        "meaning": "살 · 편안할"
+      },
+      {
+        "hanja": "思危",
+        "reading": "사위",
+        "meaning": "생각할 · 위태할"
+      }
+    ],
+    "tableQuestion": "오늘 거안사위라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 거안사위를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "tpBEelqXr6k",
+    "youtubeUrl": "https://www.youtube.com/shorts/tpBEelqXr6k",
+    "quiz": {
+      "situation": "날씨가 맑아도 비상 가방을 미리 점검했어요. 안전할 때 준비하면 어려울 때 도움이 돼요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "좌충우돌",
+        "과유불급",
+        "거안사위",
+        "결자해지"
+      ],
+      "answer": "거안사위",
+      "hintInitial": "ㄱㅇㅅㅇ"
+    }
+  },
+  {
+    "id": 55,
+    "code": "55",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "결자해지",
+    "hanja": "結者解之",
+    "summary": "일을 만든 사람이 그 일을 풀어야 해요.",
+    "story": [
+      "친구에게 한 약속을 어긴 사람이 있었어요.",
+      "스스로 사과하고 약속을 다시 지키기로 했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "結",
+        "hun": "맺을",
+        "eum": "결"
+      },
+      {
+        "char": "者",
+        "hun": "사람",
+        "eum": "자"
+      },
+      {
+        "char": "解",
+        "hun": "풀",
+        "eum": "해"
+      },
+      {
+        "char": "之",
+        "hun": "갈",
+        "eum": "지"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "結者",
+        "reading": "결자",
+        "meaning": "맺을 · 사람"
+      },
+      {
+        "hanja": "解之",
+        "reading": "해지",
+        "meaning": "풀 · 갈"
+      }
+    ],
+    "tableQuestion": "오늘 결자해지라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 결자해지를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "5QUisaiaWvQ",
+    "youtubeUrl": "https://www.youtube.com/shorts/5QUisaiaWvQ",
+    "quiz": {
+      "situation": "친구에게 한 약속을 어긴 사람이 있었어요. 스스로 사과하고 약속을 다시 지키기로 했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "언행일치",
+        "결자해지",
+        "인과응보",
+        "명약관화"
+      ],
+      "answer": "결자해지",
+      "hintInitial": "ㄱㅈㅎㅈ"
+    }
+  },
+  {
+    "id": 56,
+    "code": "56",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "인과응보",
+    "hanja": "因果應報",
+    "summary": "원인에 따라 그에 맞는 결과가 돌아와요.",
+    "story": [
+      "친구에게 친절을 베풀자 친구도 도움을 주었어요.",
+      "어떤 행동을 하느냐에 따라 결과가 달라질 수 있지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "因",
+        "hun": "인할",
+        "eum": "인"
+      },
+      {
+        "char": "果",
+        "hun": "과실",
+        "eum": "과"
+      },
+      {
+        "char": "應",
+        "hun": "응할",
+        "eum": "응"
+      },
+      {
+        "char": "報",
+        "hun": "갚을",
+        "eum": "보"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "因果",
+        "reading": "인과",
+        "meaning": "인할 · 과실"
+      },
+      {
+        "hanja": "應報",
+        "reading": "응보",
+        "meaning": "응할 · 갚을"
+      }
+    ],
+    "tableQuestion": "오늘 인과응보라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 인과응보를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "EHs2edIF4PA",
+    "youtubeUrl": "https://www.youtube.com/shorts/EHs2edIF4PA",
+    "quiz": {
+      "situation": "친구에게 친절을 베풀자 친구도 도움을 주었어요. 어떤 행동을 하느냐에 따라 결과가 달라질 수 있지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "인과응보",
+        "일거양득",
+        "소탐대실",
+        "자업자득"
+      ],
+      "answer": "인과응보",
+      "hintInitial": "ㅇㄱㅇㅂ"
+    }
+  },
+  {
+    "id": 57,
+    "code": "57",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "일거양득",
+    "hanja": "一舉兩得",
+    "summary": "한 번 행동해 두 가지 이익을 얻어요.",
+    "story": [
+      "산책하면서 떨어진 쓰레기를 주웠어요.",
+      "몸도 움직이고 동네도 깨끗해졌지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "一",
+        "hun": "한",
+        "eum": "일"
+      },
+      {
+        "char": "舉",
+        "hun": "들",
+        "eum": "거"
+      },
+      {
+        "char": "兩",
+        "hun": "두",
+        "eum": "양"
+      },
+      {
+        "char": "得",
+        "hun": "얻을",
+        "eum": "득"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "一舉",
+        "reading": "일거",
+        "meaning": "한 · 들"
+      },
+      {
+        "hanja": "兩得",
+        "reading": "양득",
+        "meaning": "두 · 얻을"
+      }
+    ],
+    "tableQuestion": "오늘 일거양득이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 일거양득을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "9TEfe2pLOgs",
+    "youtubeUrl": "https://www.youtube.com/shorts/9TEfe2pLOgs",
+    "quiz": {
+      "situation": "산책하면서 떨어진 쓰레기를 주웠어요. 몸도 움직이고 동네도 깨끗해졌지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "금시초문",
+        "각주구검",
+        "거안사위",
+        "일거양득"
+      ],
+      "answer": "일거양득",
+      "hintInitial": "ㅇㄱㅇㄷ"
+    },
+    "relatedSajaIds": [
+      1
+    ]
+  },
+  {
+    "id": 58,
+    "code": "58",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "금시초문",
+    "hanja": "今時初聞",
+    "summary": "지금 처음 듣는 이야기예요.",
+    "story": [
+      "친구가 새로운 박물관이 생겼다고 알려 주었어요.",
+      "처음 듣는 소식이라 신기했지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "今",
+        "hun": "이제",
+        "eum": "금"
+      },
+      {
+        "char": "時",
+        "hun": "때",
+        "eum": "시"
+      },
+      {
+        "char": "初",
+        "hun": "처음",
+        "eum": "초"
+      },
+      {
+        "char": "聞",
+        "hun": "들을",
+        "eum": "문"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "今時",
+        "reading": "금시",
+        "meaning": "이제 · 때"
+      },
+      {
+        "hanja": "初聞",
+        "reading": "초문",
+        "meaning": "처음 · 들을"
+      }
+    ],
+    "tableQuestion": "오늘 금시초문이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 금시초문을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "044d2_qg_3c",
+    "youtubeUrl": "https://www.youtube.com/shorts/044d2_qg_3c",
+    "quiz": {
+      "situation": "친구가 새로운 박물관이 생겼다고 알려 주었어요. 처음 듣는 소식이라 신기했지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "과유불급",
+        "결자해지",
+        "금시초문",
+        "좌충우돌"
+      ],
+      "answer": "금시초문",
+      "hintInitial": "ㄱㅅㅊㅁ"
+    }
+  },
+  {
+    "id": 59,
+    "code": "59",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "좌충우돌",
+    "hanja": "左衝右突",
+    "summary": "이리저리 부딪치며 서툴게 움직여요.",
+    "story": [
+      "처음 요리를 해 보니 물건을 찾느라 정신이 없었어요.",
+      "여기저기 실수하면서도 하나씩 배웠지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "左",
+        "hun": "왼",
+        "eum": "좌"
+      },
+      {
+        "char": "衝",
+        "hun": "찌를",
+        "eum": "충"
+      },
+      {
+        "char": "右",
+        "hun": "오른",
+        "eum": "우"
+      },
+      {
+        "char": "突",
+        "hun": "부딪칠",
+        "eum": "돌"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "左衝",
+        "reading": "좌충",
+        "meaning": "왼 · 찌를"
+      },
+      {
+        "hanja": "右突",
+        "reading": "우돌",
+        "meaning": "오른 · 부딪칠"
+      }
+    ],
+    "tableQuestion": "오늘 좌충우돌이라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 좌충우돌을 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "G9i0xTynVGk",
+    "youtubeUrl": "https://www.youtube.com/shorts/G9i0xTynVGk",
+    "quiz": {
+      "situation": "처음 요리를 해 보니 물건을 찾느라 정신이 없었어요. 여기저기 실수하면서도 하나씩 배웠지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "인과응보",
+        "좌충우돌",
+        "명약관화",
+        "언행일치"
+      ],
+      "answer": "좌충우돌",
+      "hintInitial": "ㅈㅊㅇㄷ"
+    }
+  },
+  {
+    "id": 60,
+    "code": "60",
+    "pack": 5,
+    "packName": "주의·지혜",
+    "title": "명약관화",
+    "hanja": "明若觀火",
+    "summary": "불을 보듯 아주 분명해요.",
+    "story": [
+      "어두운 방에 불을 켜니 어디에 물건이 있는지 뚜렷하게 보였어요.",
+      "누구나 알 만큼 분명한 일이었지요."
+    ],
+    "hanjaChars": [
+      {
+        "char": "明",
+        "hun": "밝을",
+        "eum": "명"
+      },
+      {
+        "char": "若",
+        "hun": "같을",
+        "eum": "약"
+      },
+      {
+        "char": "觀",
+        "hun": "볼",
+        "eum": "관"
+      },
+      {
+        "char": "火",
+        "hun": "불",
+        "eum": "화"
+      }
+    ],
+    "meaningParts": [
+      {
+        "hanja": "明若",
+        "reading": "명약",
+        "meaning": "밝을 · 같을"
+      },
+      {
+        "hanja": "觀火",
+        "reading": "관화",
+        "meaning": "볼 · 불"
+      }
+    ],
+    "tableQuestion": "오늘 명약관화라는 말을 쓸 만한 일이 있었나요?",
+    "tableMission": "가족 한 사람의 이야기를 듣고 명약관화를 넣어 한 문장으로 말해 보세요.",
+    "youtubeId": "4zkDcUs98kk",
+    "youtubeUrl": "https://www.youtube.com/shorts/4zkDcUs98kk",
+    "quiz": {
+      "situation": "어두운 방에 불을 켜니 어디에 물건이 있는지 뚜렷하게 보였어요. 누구나 알 만큼 분명한 일이었지요. 이 상황에 어울리는 사자성어는?",
+      "choices": [
+        "명약관화",
+        "소탐대실",
+        "자업자득",
+        "일거양득"
+      ],
+      "answer": "명약관화",
+      "hintInitial": "ㅁㅇㄱㅎ"
+    }
+  }
+]
